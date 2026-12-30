@@ -299,6 +299,12 @@
                                     <small>Penilaian Kinerja Rekanan</small>
                                 </a>
                             </li>
+                            <li>
+                                <a class="dropdown-item" href="<?= base_url('administrator/Tim_teknis_pengadaan') ?>">
+                                    <i class="fa-solid fa-users-gear px-1"></i>
+                                    <small>Tim Teknis Pengadaan</small>
+                                </a>
+                            </li>
                             <!-- <li>
                                 <a class="dropdown-item" href="#">
                                     <i class="fa-solid fa-chart-area px-1"></i>
